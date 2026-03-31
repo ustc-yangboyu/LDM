@@ -28,17 +28,7 @@ model/*.pth
 model/*.pt
 model/checkpoint_*
 
-# VAE models (large)
-sd-vae-ft-mse/
-
-# Latent cache
-latent_img/
-
-# Dataset (usually too large for git)
-dataset/
-
-# Output
-output/
+# NOTE: dataset/, latent_img/, sd-vae-ft-mse/, output/ are tracked via LFS
 
 # OS
 .DS_Store
