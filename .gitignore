@@ -23,9 +23,10 @@ htmlcov/
 logs/
 *.log
 
-# Model checkpoints
+# Model checkpoints (keep history but not large files)
 model/*.pth
 model/*.pt
+model/checkpoint_*
 
 # VAE models (large)
 sd-vae-ft-mse/
