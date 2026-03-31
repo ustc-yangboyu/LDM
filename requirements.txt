@@ -1,0 +1,24 @@
+# Core ML
+torch>=2.0.0
+torchvision
+torchaudio
+
+# Diffusers for VAE
+diffusers
+accelerate
+safetensors
+
+# Utilities
+einops
+tqdm
+pillow
+pyyaml
+
+# Visualization
+matplotlib
+
+# Testing
+pytest
+
+# Optional: for faster model loading
+# accelerate

@@ -1,0 +1,48 @@
+# Model configuration
+model:
+  # UNet configuration (legacy)
+  time_embed_dim: 512
+  max_step: 1000
+  num_groups: 8
+  in_channels: 4
+  out_channels: 4
+  # DiT configuration (new - recommended for 16GB VRAM)
+  use_dit: true
+  dit:
+    patch_size: 2
+    hidden_dim: 384
+    depth: 12
+    num_heads: 6
+    mlp_ratio: 4.0
+
+# Training configuration
+training:
+  batch_size: 2
+  num_epochs: 100
+  accumulate_steps: 64
+  lr: 0.0003
+  weight_decay: 0.00001
+  muon_momentum: 0.95
+  warmup_ratio: 0.1
+  min_lr: 1e-7
+
+# Data configuration
+data:
+  image_dir: ./dataset
+  latent_dir: ./latent_img
+  test_split: 0.015
+
+# Paths
+paths:
+  vae_path: ./sd-vae-ft-mse
+  save_dir: ./model
+  log_dir: ./logs
+  output_dir: ./output
+
+# Inference configuration
+inference:
+  sampler: ddpm  # ddpm or ddim
+  ddim_steps: 50
+  eta: 0.0
+  latent_h: 64
+  latent_w: 64

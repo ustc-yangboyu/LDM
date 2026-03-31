@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# PyTest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+
+# Model checkpoints
+model/*.pth
+model/*.pt
+
+# VAE models (large)
+sd-vae-ft-mse/
+
+# Latent cache
+latent_img/
+
+# Dataset (usually too large for git)
+dataset/
+
+# Output
+output/
+
+# OS
+.DS_Store
+Thumbs.db
